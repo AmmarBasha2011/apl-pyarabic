@@ -1,18 +1,19 @@
 {
-  "name": "pyarabic",
-  "version": "1.0.0",
-  "title": "مكتبة pyarabic للغة APL",
-  "description": "معالجة النص العربي. كلمات عربية للغة APL تلف حزمة pyarabic.",
-  "entry": "pyarabic_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "PyArabic"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyarabic"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyarabic"
+ "name": "pyarabic",
+ "version": "1.0.0",
+ "title": "مكتبة pyarabic للغة APL",
+ "description": "معالجة النص العربي. كلمات عربية للغة APL تلف حزمة pyarabic.",
+ "entry": "pyarabic_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "PyArabic"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyarabic"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyarabic",
+ "package": "PyArabic"
 }
